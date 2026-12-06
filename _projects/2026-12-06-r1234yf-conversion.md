@@ -116,13 +116,13 @@ Using the R-1234yf Saturated Temperature Table (2025 ASHRAE Handbook—Fundament
 
 ### Evaluation & Engineering Takeaways
 
-1. **Mass Flow Rate Change:** The required mass flow rate increases by **$+33.7\%$** (from $0.05031$ to $0.06724\text{ kg/s}$) because R-1234yf has a $25.2\%$ smaller specific refrigerating effect ($96.67\text{ kJ/kg}$ vs. $129.20\text{ kJ/kg}$).
-2. **Inlet Volumetric Flow Rate Change:** The suction volumetric flow rate increases by **$+14.6\%$** (from $10.19$ to $11.68\text{ m}^3\text{/h}$). Although R-1234yf vapor is denser at $5^\circ\text{C}$ ($v_1 = 0.048235$ vs. $0.05625\text{ m}^3\text{/kg}$), the $14.3\%$ lower specific volume does not fully offset the $33.7\%$ increase in mass flow rate.
+1. **Mass Flow Rate Change:** The required mass flow rate increases by **$+33.7\%$** because R-1234yf has a $25.2\%$ smaller specific refrigerating effect ($96.67\text{ kJ/kg}$ vs. $129.20\text{ kJ/kg}$).
+2. **Inlet Volumetric Flow Rate Change:** The suction volumetric flow rate increases by **$+14.6\%$**. Although R-1234yf vapor is denser at $5^\circ\text{C}$ , the $14.3\%$ lower specific volume does not fully offset the $33.7\%$ increase in mass flow rate.
 3. **Compressor Displacement Requirement:** Assuming unchanged compressor rotational speed ($N$) and volumetric efficiency ($\eta_v$), the required displacement ratio is:
    $$\frac{V_{d,\text{yf}}}{V_{d,134\text{a}}} = \frac{\dot{V}_{1,\text{yf}}}{\dot{V}_{1,134\text{a}}} = \frac{11.68}{10.19} = 1.146$$
    The compressor displacement must increase by **$+14.6\%$** to maintain the $6.50\text{ kW}$ cooling capacity.
 4. **Compressor Power Change:** Required shaft power increases by **$+10.5\%$** ($+0.19\text{ kW}$, from $1.79\text{ kW}$ to $1.98\text{ kW}$).
-5. **Cooling COP Change:** System COP drops by **$-9.5\%$** (from $3.63$ to $3.29$), driven primarily by higher throttling losses across the expansion valve ($x_4 = 39.6\%$ flash gas for R-1234yf compared to $32.9\%$ for R-134a).
-6. **Condenser Heat Rejection Change:** Total heat rejected in the condenser rises by **$+2.3\%$** ($+0.19\text{ kW}$, from $8.29\text{ kW}$ to $8.48\text{ kW}$) due to the additional compressor power input.
+5. **Cooling COP Change:** System COP drops by **$-9.5\%$** , driven primarily by higher throttling losses across the expansion valve ($x_4 = 39.6\%$ flash gas for R-1234yf compared to $32.9\%$ for R-134a).
+6. **Condenser Heat Rejection Change:** Total heat rejected in the condenser rises by **$+2.3\%$** due to the additional compressor power input.
 7. **Operating Pressure Changes:** Evaporator pressure increases slightly by **$+0.105\text{ bar}$ ($+2.9\%$)** while condenser pressure decreases by **$-0.166\text{ bar}$ ($-1.3\%$)**, resulting in a slightly lower pressure differential across the system ($9.29\text{ bar}$ vs. $9.56\text{ bar}$).
 8. **Why Component Redesign Is Necessary:** Even though the cooling load and operating temperatures are unchanged, R-1234yf cannot simply be dropped into unmodified R-134a hardware without losing cooling capacity:
